@@ -1,10 +1,10 @@
 # TRUST-17
 
-**A proposal for 17 community norms for trustworthy AI agents in science.**
+**A proposal for 17 community norms for trustworthy scientific agents.**
 
 > **Status:** Draft v0.1 — open for community comment. Not a standard, not a specification.
 
-TRUST-17 proposes a starting set of community *expectations* for how scientific agents should behave, how they should be engineered and evaluated, and how they should be governed across their operational lifecycle. It applies to any AI agent that materially participates in scientific work — not only enterprise or production systems.
+TRUST-17 proposes a starting set of community *expectations* for how scientific agents should behave, how they should be engineered and evaluated, and how they should be governed across their operational lifecycle. It applies to any scientific agent that materially participates in scientific work — not only enterprise or production systems.
 
 These are not best practices. They are the baseline from which best practices can be developed, and those will reasonably differ across scientific domains.
 
