@@ -1,10 +1,10 @@
 # 
 
-# TRUST-17: Proposal for *17 Community Norms for Trustworthy SI Agents in Science*
+# TRUST-17: Proposal for *17 Community Norms for Trustworthy Scientific Agents*
 
 TRUST-17 is an initial proposal for defining community expectations for how scientific agents should behave, be engineered and evaluated, and be governed throughout their operational lifecycle.
 
-These seventeen norms are applicable to all superintelligence (SI) agents that materially participate in scientific work, not just enterprise agents. These norms should be applied proportionately based on risk, autonomy, and whether the agent is private, shared, or operational.
+These seventeen norms are applicable to all scientific agents that materially participate in scientific work, not just enterprise agents. These norms should be applied proportionately based on risk, autonomy, and whether the agent is private, shared, or operational.
 
 Two key points need to be made:
 
@@ -275,7 +275,7 @@ Scientific agents can change when their components, dependencies, configurations
 
 Material changes may include changes to:
 
-* the underlying SI model;  
+* the underlying model;  
 * prompts, instructions, or behavioral policies;  
 * scientific context or grounding resources;  
 * tools, APIs, or external services;  
@@ -363,7 +363,7 @@ Relevant resources may include:
 * publications and knowledge resources;  
 * scientific software and algorithms;  
 * scientific models;  
-* SI and foundation models;  
+* foundation models;  
 * other agents and services;  
 * instruments or observational resources; and  
 * human contributors where appropriate.
